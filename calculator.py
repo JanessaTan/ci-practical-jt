@@ -1,4 +1,4 @@
-STUDENT_INITIALS = "AB"
+STUDENT_INITIALS = "JT"
 
 
 def add(a, b):
